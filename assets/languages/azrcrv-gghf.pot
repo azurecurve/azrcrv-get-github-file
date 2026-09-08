@@ -1,0 +1,281 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Get GitHub File\n"
+"POT-Creation-Date: 2026-08-15 00:00+0000\n"
+"PO-Revision-Date: 2026-08-15 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: translate@azurecurve.co.uk\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: manual\n"
+"X-Poedit-Basepath: ../..\n"
+"X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e;esc_attr__;esc_attr_e\n"
+"X-Poedit-SearchPath-0: ../..\n"
+
+#: includes/tab-other-plugins.php:50
+msgid "%1$s was one of the first plugin developers to start developing for ClassicPress; all plugins are available from %2$s and are integrated with the %3$s plugin for fully integrated, no hassle, updates."
+msgstr ""
+
+#: includes/tab-instructions.php:34
+msgid "1 to output HTML as text, 0 to output as HTML"
+msgstr ""
+
+#: includes/tab-instructions.php:35
+msgid "1 to output shortcodes as text, 0 to output as an active shortcode"
+msgstr ""
+
+#: includes/tab-settings.php:134
+msgid "Cached Files"
+msgstr ""
+
+#: includes/functions-settings.php:68
+msgid "Cached files cleared."
+msgstr ""
+
+#: includes/tab-instructions.php:42
+msgid "Caching"
+msgstr ""
+
+#: includes/tab-settings.php:92
+msgid "ClassicPress titles?"
+msgstr ""
+
+#: includes/tab-settings.php:140
+msgid "Clear Cached Files"
+msgstr ""
+
+#: includes/functions-scripts.php:74
+msgid "Clear all cached GitHub files? The next page view for each [github-file] shortcode will re-fetch from GitHub."
+msgstr ""
+
+#: includes/tab-settings.php:107
+msgid "Convert \"=\" heading to markdown tag such as \"#####\"."
+msgstr ""
+
+#: includes/tab-settings.php:115
+msgid "Convert \"==\" heading to markdown tag such as \"###\"."
+msgstr ""
+
+#: includes/tab-settings.php:123
+msgid "Convert \"===\" heading to markdown tag such as \"#\"."
+msgstr ""
+
+#: includes/tab-settings.php:104
+msgid "Convert Heading \"=\" to:"
+msgstr ""
+
+#: includes/tab-settings.php:112
+msgid "Convert Heading \"==\" to:"
+msgstr ""
+
+#: includes/tab-settings.php:120
+msgid "Convert Heading \"===\" to:"
+msgstr ""
+
+#: includes/tab-settings.php:95
+msgid "Convert using settings below"
+msgstr ""
+
+#: includes/tab-settings.php:33
+msgid "Default Account"
+msgstr ""
+
+#: includes/tab-settings.php:49
+msgid "Default Branch"
+msgstr ""
+
+#: includes/tab-settings.php:57
+msgid "Default File"
+msgstr ""
+
+#: includes/tab-settings.php:41
+msgid "Default Folder"
+msgstr ""
+
+#: includes/tab-settings.php:36
+msgid "Default GitHub account."
+msgstr ""
+
+#: includes/tab-settings.php:52
+msgid "Default GitHub branch. Many repositories now default to \"main\" rather than \"master\" - check the repository if the file cannot be found."
+msgstr ""
+
+#: includes/tab-settings.php:60
+msgid "Default GitHub file."
+msgstr ""
+
+#: includes/tab-settings.php:44
+msgid "Default GitHub folder (only required if file not in root)."
+msgstr ""
+
+#: includes/tab-instructions.php:26
+msgid "Every attribute below is optional and falls back to the matching default configured on the Settings tab, except \"repository\" which has no default and must always be supplied."
+msgstr ""
+
+#: includes/tab-instructions.php:39
+msgid "Example"
+msgstr ""
+
+#: includes/tab-instructions.php:44
+msgid "Fetched files are cached for a period of time so pages using this shortcode don\'t fetch from GitHub on every page view. If the source file has changed on GitHub and you want the change to show immediately, use the \"Clear Cached Files\" button on the Settings tab."
+msgstr ""
+
+#: includes/tab-settings.php:135
+msgid "Fetched files are cached for a period of time so that a page using the [github-file] shortcode does not fetch from GitHub on every single page view. If you have just updated the source file on GitHub and want visitors to see the change immediately, clear the cache below."
+msgstr ""
+
+#: includes/functions-menu.php:49
+msgid "Get GitHub File"
+msgstr ""
+
+#: includes/functions-menu.php:48
+msgid "Get GitHub File Settings"
+msgstr ""
+
+#: includes/functions-shortcode.php:142
+msgid "GitHub returned an error (HTTP %d) while fetching this file. Please check the account, repository, branch, folder and file name are correct."
+msgstr ""
+
+#: includes/tab-settings.php:67
+msgid "HTML output as text"
+msgstr ""
+
+#: includes/tab-settings.php:87
+msgid "If the entered text cannot be found, the whole file is read."
+msgstr ""
+
+#: includes/tab-instructions.php:19 includes/tabs-output.php:22
+msgid "Instructions"
+msgstr ""
+
+#: includes/tab-settings.php:97
+msgid "Leave in output untouched"
+msgstr ""
+
+#: includes/tab-other-plugins.php:41
+msgid "Other Plugins"
+msgstr ""
+
+#: includes/tab-other-plugins.php:53
+msgid "Other plugins available from %s, which you are not using, are:"
+msgstr ""
+
+#: includes/tab-settings.php:68
+msgid "Output HTML as simple text"
+msgstr ""
+
+#: includes/tab-settings.php:65
+msgid "Output HTML as text?"
+msgstr ""
+
+#: includes/tab-instructions.php:23
+msgid "Output is in markdown - use a plugin such as Markdown by azurecurve to convert it to HTML if needed."
+msgstr ""
+
+#: includes/tab-settings.php:77
+msgid "Output shortcodes as simple text"
+msgstr ""
+
+#: includes/tab-settings.php:74
+msgid "Output shortcodes as text?"
+msgstr ""
+
+#: includes/functions-shortcode.php:193
+msgid "Please specify at least an account and a repository for the github-file shortcode."
+msgstr ""
+
+#: includes/tab-settings.php:96
+msgid "Remove from output"
+msgstr ""
+
+#: includes/tab-settings.php:129
+msgid "Save Settings"
+msgstr ""
+
+#: includes/functions-settings.php:69
+msgid "Security check failed - please try again."
+msgstr ""
+
+#: includes/functions-menu.php:35 includes/tabs-output.php:21
+msgid "Settings"
+msgstr ""
+
+#: includes/functions-settings.php:67
+msgid "Settings saved."
+msgstr ""
+
+#: includes/tab-instructions.php:25
+msgid "Shortcode attributes"
+msgstr ""
+
+#: includes/tab-settings.php:76
+msgid "Shortcode output as text"
+msgstr ""
+
+#: includes/tab-settings.php:86
+msgid "Start reading file from section of text such as \"== Description ==\"."
+msgstr ""
+
+#: includes/tab-settings.php:83
+msgid "Start reading from..."
+msgstr ""
+
+#: includes/tabs-output.php:76
+msgid "Support"
+msgstr ""
+
+#: includes/tab-settings.php:23
+msgid "These are the default values used by the [github-file] shortcode when a given attribute isn\'t supplied in the shortcode itself. Every value below (except \"repository\", which has no default) can also be overridden per-shortcode."
+msgstr ""
+
+#: includes/tab-instructions.php:21
+msgid "This plugin fetches the content of a file from a public GitHub repository and outputs it wherever you place the [github-file] shortcode."
+msgstr ""
+
+#: includes/tab-settings.php:99
+msgid "What should be done with ==ClassicPress titles==? If \"Convert\" is selected, the settings below will be used."
+msgstr ""
+
+#: includes/tabs-output.php:85
+msgid "You can help support the development of our free plugins by donating a small amount of money."
+msgstr ""
+
+#: includes/functions-settings.php:176 includes/functions-settings.php:201
+msgid "You do not have permissions to perform this action."
+msgstr ""
+
+#: includes/functions-settings.php:39
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: includes/tab-instructions.php:28
+msgid "account on GitHub"
+msgstr ""
+
+#: includes/tab-instructions.php:30
+msgid "branch to get the file from"
+msgstr ""
+
+#: includes/tab-instructions.php:36
+msgid "convert, remove, or leave"
+msgstr ""
+
+#: includes/tab-instructions.php:32
+msgid "file to get from the GitHub repository"
+msgstr ""
+
+#: includes/tab-instructions.php:31
+msgid "folder containing the file"
+msgstr ""
+
+#: includes/tab-instructions.php:29
+msgid "name of the GitHub repository (required, no default)"
+msgstr ""
+
+#: includes/tab-instructions.php:33
+msgid "text in the file to start outputting from, e.g. \"# Description\""
+msgstr ""

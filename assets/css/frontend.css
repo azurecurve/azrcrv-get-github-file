@@ -1,0 +1,16 @@
+/**
+ * Front-end styling for [github-file] shortcode output.
+ *
+ * The fetched file is markdown (or plain text), separated only by "\n"
+ * characters - browsers collapse plain newlines inside HTML, so without
+ * this rule the output renders as one unbroken block with no visible line
+ * breaks. white-space: pre-wrap preserves the fetched file's own line
+ * breaks (and still wraps long lines, unlike plain "pre") while still
+ * displaying markdown syntax (e.g. "#", "===") literally, since this
+ * plugin outputs markdown rather than HTML - pair it with a markdown
+ * renderer, such as Markdown by azurecurve, to convert that markdown
+ * syntax into proper headings/formatting.
+ */
+.azrcrv-gghf {
+	/*white-space: pre-wrap;*/
+}
