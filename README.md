@@ -54,6 +54,10 @@ Many GitHub repositories now default to a branch called "main" rather than "mast
 
 ## Changelog
 
+### [Version 2.0.1](https://github.com/azurecurve/azrcrv-get-github-file/releases/tag/v2.0.1)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.0.0](https://github.com/azurecurve/azrcrv-get-github-file/releases/tag/v2.0.0)
 
 * Rebuilt to match the current azurecurve plugin architecture (namespaced code, settings/menu/shortcode split across includes files, tabbed admin UI matching Shortcodes in Comments).
